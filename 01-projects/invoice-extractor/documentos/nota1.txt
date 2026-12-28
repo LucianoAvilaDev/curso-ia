@@ -1,0 +1,15 @@
+NOTA FISCAL DE SERVIÇO Nº 000456
+Emitente: Ávila Dev Consultoria
+CNPJ: 45.678.901/0001-23
+Data de emissão: 05/12/2026
+Cliente: Supermercado Bom Preço
+Descrição: Desenvolvimento de sistema de controle de estoque
+Valor total: R$ 7.800,00
+---
+NOTA FISCAL DE SERVIÇO Nº 000457
+Emitente: Ávila Dev Consultoria
+CNPJ: 45.678.901/0001-23
+Data de emissão: 12/12/2026
+Cliente: Farmácia Saúde Viva
+Descrição: Correção de bugs no sistema de vendas
+Valor total: R$ 1.900,00

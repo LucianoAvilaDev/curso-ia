@@ -1,0 +1,15 @@
+RECIBO Nº 089
+Data: 03/02/2026
+Recebido de: Padaria Central
+Referente a: Manutenção do sistema de pedidos
+Valor: R$ 1.250,75
+---
+RECIBO Nº 090
+Valor: R$ 300,00
+---
+RECIBO Nº 091
+Data: 10/02/2026
+Recebido de: Oficina do Zé
+CNPJ: 55.666.777/0001-88
+Referente a: Site institucional
+Valor: R$ 2.400,00

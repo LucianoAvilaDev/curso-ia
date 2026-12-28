@@ -390,3 +390,26 @@
 ## Entregas da fase 1
 
 - **Entrega**: 3 prompts versionados: classificador, extrator e resumidor.
+
+- **Anotações**:
+  - Todo prompt é um json com os seguintes campos:
+    - name: _string_,
+    - version: _string_,
+    - temperature: _number (float)_ de 0 à 1.5,
+    - changelog: _string_,
+    - system: _text_
+      - **Papel**: Papel do prompt.
+      - **Classes**: Caso seja classificador.
+      - **Regras**: Define delimitadores, excessões e saída.
+      - **Formato**: formato dos dados da saída.
+    - buildUserPrompt(string): _function_
+      - **Few-shot**: alguns exemplos de entrada e respectiva saída.
+      - **Ordem**: onde usará.
+  - A API possui:
+    - **Schema:** validador de saída com zod.
+    - **TypeSchema**: tipágem da saída baseado no schema.
+    - **Function(string)**: retorna o response.
+      - **Chaves do .env**: chave, modelo e baseUrl.
+      - **Chamada POST**: chamada usando dados do prompt.
+        - **Body**: model, temperature, messages - array de role(system|user)/content(system|buildUserPrompt)
+        -
