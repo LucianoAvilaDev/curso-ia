@@ -1,0 +1,3 @@
+Ata da reunião de 20 de dezembro de 2026. Participaram Luciano, Maria e João. Foi decidido que o lançamento do aplicativo será adiado de janeiro para março de 2027, porque os testes de pagamento ainda apresentam falhas. Maria ficou responsável por corrigir o fluxo de PIX até 15 de janeiro. João vai revisar a tela de cadastro. A próxima reunião ficou marcada para 10 de janeiro de 2027.
+---
+A reunião foi cancelada.

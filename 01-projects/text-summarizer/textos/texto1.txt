@@ -1,0 +1,3 @@
+A prefeitura de Bocaiúva anunciou nesta segunda-feira o início das obras de revitalização da praça central. O projeto, orçado em R$ 1,2 milhão, prevê nova iluminação, reforma do coreto e plantio de 80 árvores. Segundo a secretaria de obras, o prazo de conclusão é de seis meses e o comércio ao redor da praça continuará funcionando durante a intervenção.
+---
+O time de desenvolvimento concluiu a migração do sistema de pagamentos para a nova API. A mudança reduz o tempo médio de confirmação de um PIX de 40 segundos para menos de 5 segundos. Durante a migração, foram encontrados e corrigidos três problemas de duplicidade de cobrança. A equipe informou que nenhum cliente foi cobrado duas vezes e que os registros antigos serão mantidos por cinco anos, conforme exigência legal.
