@@ -9,7 +9,21 @@ e o versionamento segue [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Adicionado
 
-- Nada ainda.
+- `index.ts` aceita vários arquivos `.txt` como argumento,
+  ex: `pnpm dev nota1.txt nota2.txt`.
+- `index.ts` aceita uma pasta como argumento e processa todos
+  os `.txt` de dentro dela em ordem alfabética, ex: `pnpm dev documentos`.
+- Um mesmo arquivo pode conter vários documentos separados por uma
+  linha com `---`, processados um por vez.
+- Erro em um documento não interrompe o processamento dos demais.
+- Arquivos de exemplo em `documentos/`: `nota1.txt`, `nota2.txt`
+  e `nota3.txt`, cada um com mais de uma nota.
+- `README.md` com instruções de instalação, uso e problemas comuns.
+- `GUIDE.md` explicando como o projeto foi feito e cada arquivo.
+
+### Alterado
+
+- Sem argumento, o `index.ts` continua usando o documento de exemplo embutido.
 
 ## [1.1.0] - 2026-12-28
 
