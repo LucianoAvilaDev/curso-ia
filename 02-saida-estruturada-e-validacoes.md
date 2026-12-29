@@ -1,4 +1,4 @@
-# Saída estruturada e validação
+# SAÍDA ESTRUTURADA E VALIDAÇÃO
 
 - **Objetivo**: IA que seu sistema consegue consumir sem quebrar.
 
