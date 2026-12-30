@@ -1,0 +1,138 @@
+import type { EvalCase } from "../schemas.js";
+
+export const evalCases: EvalCase[] = [
+  {
+    name: "json quebrado sem palavra igual",
+    question: "o que fazer quando o JSON vem quebrado?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Retry e Fallback",
+  },
+  {
+    name: "parse direto termo exato",
+    question: "por que não usar parse direto?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Validação com Zod",
+  },
+  {
+    name: "medir textos parecidos",
+    question: "como medir se dois textos são parecidos?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Similaridade de Cosseno",
+  },
+  {
+    name: "plano b quando tudo falha",
+    question: "qual é o plano B quando todas as tentativas falham?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Retry e Fallback",
+  },
+  {
+    name: "erro sem lançar exceção",
+    question: "como validar sem lançar exceção?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Validação com Zod",
+  },
+  {
+    name: "ângulo entre vetores",
+    question: "o que o ângulo entre dois vetores indica?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Similaridade de Cosseno",
+  },
+  {
+    name: "identificador exato safeParse",
+    question: "safeParse",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Validação com Zod",
+  },
+  {
+    name: "identificador exato jitter",
+    question: "jitter",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Retry e Fallback",
+  },
+  {
+    name: "pergunta indireta sem termo técnico",
+    question: "como evitar que a resposta da IA quebre meu sistema?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Validação com Zod",
+  },
+  {
+    name: "pergunta com distrator de outra seção",
+    question: "como validar o JSON depois de tentar de novo?",
+    expectedDocument: "fase-2.md",
+    expectedTitle: "Validação com Zod",
+  },
+  {
+    name: "custo e token",
+    question: "por que contar palavras não estima o custo da chamada?",
+    expectedDocument: "fase-0.md",
+    expectedTitle: "Token e Vocabulário",
+  },
+  {
+    name: "informação fora do contexto",
+    question: "o que acontece com informação que não cabe na chamada?",
+    expectedDocument: "fase-0.md",
+    expectedTitle: "Janela de Contexto",
+  },
+  {
+    name: "resposta confiante e errada",
+    question: "por que o modelo inventa informação parecendo seguro?",
+    expectedDocument: "fase-0.md",
+    expectedTitle: "Alucinação",
+  },
+  {
+    name: "exemplos no prompt",
+    question: "como mostrar o comportamento esperado com casos concretos?",
+    expectedDocument: "fase-1.md",
+    expectedTitle: "Few-Shot e Exemplos",
+  },
+  {
+    name: "comando escondido no documento",
+    question: "como evitar que o texto analisado vire instrução?",
+    expectedDocument: "fase-1.md",
+    expectedTitle: "Delimitadores entre Instrução e Dados",
+  },
+  {
+    name: "prompt como código",
+    question: "como saber qual alteração de prompt piorou o resultado?",
+    expectedDocument: "fase-1.md",
+    expectedTitle: "Versionamento de Prompts",
+  },
+  {
+    name: "identificador exato pgvector",
+    question: "pgvector",
+    expectedDocument: "fase-3.md",
+    expectedTitle: "pgvector",
+  },
+  {
+    name: "fundir dois rankings",
+    question: "como combinar resultado vetorial e textual sem comparar score?",
+    expectedDocument: "fase-3.md",
+    expectedTitle: "RRF Reciprocal Rank Fusion",
+  },
+  {
+    name: "segunda etapa de ordenação",
+    question: "por que reordenar candidatos depois da busca inicial?",
+    expectedDocument: "fase-3.md",
+    expectedTitle: "Reranking",
+  },
+  {
+    name: "índice aproximado",
+    question: "como buscar vetor em base grande sem comparar com todos?",
+    expectedDocument: "fase-3.md",
+    expectedTitle: "Índice HNSW",
+  },
+  {
+    name: "negativo assunto ausente",
+    question: "como configurar um cluster Kubernetes em produção?",
+    expectedDocument: null,
+    expectedTitle: null,
+    maxSimilarity: 0.35,
+  },
+  {
+    name: "negativo outro domínio",
+    question: "qual a melhor receita de bolo de cenoura?",
+    expectedDocument: null,
+    expectedTitle: null,
+    maxSimilarity: 0.35,
+  },
+];
